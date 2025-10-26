@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 6 - El enemigo interno | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+    }
+    .color-dot {
+      width: 14px; height: 14px; border-radius: 50%; display: inline-block;
+    }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 6: El enemigo interno - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “Yo, el Señor, examino el corazón y pruebo la mente, para dar a cada uno lo que merece según sus obras.”<br>
+    <strong>Jeremías 17:10</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Qué situaciones han revelado que a veces el enemigo más grande está en nosotros mismos?</p>
+    <p class="ejemplo">Ejemplo 1: "Cuando dejé que el orgullo me impidiera pedir perdón."</p>
+    <p class="ejemplo">Ejemplo 2: "Cuando permití que la envidia dañara una amistad."</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Cada persona compartirá brevemente algo que le cuesta obedecer o entregar a Dios. El maestro anotará verbalmente los temas comunes para orar al final.</p>
+    <p class="ejemplo">Ejemplo 1: "Me cuesta confiar cuando no tengo el control."</p>
+    <p class="ejemplo">Ejemplo 2: "Me cuesta dejar el rencor hacia alguien."</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Josué 7 – Acán peca y trae derrota a Israel.<br>
+      <span class="desarrollo">La desobediencia personal puede afectar a toda la comunidad.</span><br>
+
+      Salmo 139:1–16 – Dios ve y conoce todo de nosotros.<br>
+      <span class="desarrollo">Nada puede ocultarse de Dios; Él escudriña lo más profundo.</span><br>
+
+      Esdras 10:11 – Confesión y separación del pecado.<br>
+      <span class="desarrollo">Dios pide decisiones radicales para restaurar la santidad.</span><br>
+
+      Lucas 12:15 – Guardaos de toda avaricia.<br>
+      <span class="desarrollo">El materialismo puede destruirnos espiritualmente si no lo vencemos.</span><br>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Por qué fue tan grave el pecado de Acán?</li>
+      <p class="ejemplo">Ejemplo 1: "Afectó a toda la comunidad con su desobediencia."</p>
+      <p class="ejemplo">Ejemplo 2: "Mostró incredulidad y codicia."</p>
+
+      <li>¿Qué aprendemos sobre la confesión y el arrepentimiento en este relato?</li>
+      <p class="ejemplo">Ejemplo 1: "Dios da tiempo para confesar, pero espera sinceridad."</p>
+      <p class="ejemplo">Ejemplo 2: "Confesar solo por miedo no es verdadero arrepentimiento."</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">🙏 Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué actitudes o pecados ocultos podrías estar justificando en tu vida?</p>
+    <p class="ejemplo">Ejemplo 1: "La crítica constante a otros, aunque la vea como sinceridad."</p>
+    <p class="ejemplo">Ejemplo 2: "Pensar que pequeñas mentiras no hacen daño."</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> En voz alta cada persona menciona una palabra que simbolice lo que quiere entregar a Dios (ej: control, culpa, rencor), luego el maestro ora por todos.</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Esta semana, identifica un pecado "invisible" (como orgullo, codicia o envidia) y ora cada día por victoria sobre él.</p>
+    <p class="ejemplo">Ejemplo 1: "Hoy entregaré mi envidia en oración a Dios."</p>
+    <p class="ejemplo">Ejemplo 2: "Decido no criticar a nadie durante esta semana."</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> El grupo escoge una frase corta que sirva como recordatorio semanal de entrega y la repite al unísono.</p>
+    <p class="ejemplo">Ejemplo 1: "¡Dios ve y transforma el corazón!"</p>
+    <p class="ejemplo">Ejemplo 2: "¡No escondo nada, todo lo entrego!"</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
